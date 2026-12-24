@@ -32,10 +32,14 @@
         margin: auto;
            
     }
+
+    fieldset {
+    border: 0;
+    }
     .stroke_color {
-          width:32px;
-          height:32px;
-          border: solid white 3px;
+          width:5vh;
+          height:5vh;
+          
         }
 
     .stroke_color:hover {
@@ -82,7 +86,7 @@
 
 
         body{
-            font-family: Helvetica, Verdana;
+            font-family: Delight, Delight;
              width: 100%;   
         }
   
@@ -100,6 +104,10 @@
             flex-wrap: wrap;
             gap: 5px;
             padding: 20px;
+                } 
+
+        .hidden {
+            display:none;
                 }
 
         
@@ -119,10 +127,8 @@
         }
         #controls, .des {
             width:var(--canvasSize);
-            border:var(--borderStyle); 
             padding: 5px;
             margin-bottom:5px;
-            background-color: lightgrey;
             margin-inline:0px;
         }
         
