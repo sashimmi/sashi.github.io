@@ -18,15 +18,15 @@ https://oldcompcz.github.io/jgs/joan_stark/
   alternatively you can save them in a another file for safe keeping.
 */
 //mine
-const GOOGLE_FORM_ID = "1FAIpQLScoGz_QbDtoTdXdRmH5dDlIpCo2DNZY-LEg3SKhtHKNSlAcAw";
-const IMGUR_ID = "entry.2109284117";
-const NAME_ID = "entry.1862726355";
-const GOOGLE_SHEET_ID = "1ktraLj0cL4rySe8eQsC892Bd0qsPlKtR6vk-Fmbb2BE";
+const GOOGLE_FORM_ID = "1FAIpQLSejizUrut1gOix7KJUjCHIB_mZ23ewvmHlHeGz5w-9T8GDZ1w";
+const IMGUR_ID = "entry.1506925461";
+const NAME_ID = "entry.1003724762";
+const GOOGLE_SHEET_ID = "1Gko-4I5rEVx0ZXWhanVpScnOGcTAsEulrerUFKM18dg";
 
 // turn on or off gallery
 const DISPLAY_IMAGES = true;
 // post approval - make false if you dont want to approve images
-const IMAGE_APPROVAL = true;
+const IMAGE_APPROVAL = false;
 
 // optional I recommend getting your own client ID https://apidocs.imgur.com/ */
 const CLIENT_ID = "bfaaee57f0b78f1";
